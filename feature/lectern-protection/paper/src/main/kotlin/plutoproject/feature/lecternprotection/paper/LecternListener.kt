@@ -14,6 +14,7 @@ import plutoproject.foundation.paper.inventory.isOpenableBook
 object LecternListener : Listener {
     @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
     fun PlayerTakeLecternBookEvent.e() {
+        val lectern = lectern ?: return
         if (!lectern.isProtected) return
         if (lectern.protector == player || player.hasPermission(LECTERN_PROTECTION_BYPASS_PERMISSION)) return
         player.sendActionBar(LECTERN_PROTECTED_ON_ACTION.replace("<player>", lectern.protectorName))
