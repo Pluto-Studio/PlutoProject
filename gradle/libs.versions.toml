@@ -23,7 +23,7 @@ twelvemonkeys = "3.13.0"
 zstd-jni = "1.5.7-4"
 
 [plugins]
-shadow = { id = "com.gradleup.shadow", version = "9.0.0-rc3" }
+shadow = { id = "com.gradleup.shadow", version = "9.7.0-SNAPSHOT" }
 resourceFactory-paper = { id = "xyz.jpenilla.resource-factory-paper-convention", version.ref = "resource-factory" }
 resourceFactory-velocity = { id = "xyz.jpenilla.resource-factory-velocity-convention", version.ref = "resource-factory" }
 
@@ -39,7 +39,7 @@ jetbrains-compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", 
 jetbrains-compose-runtime-saveable = { module = "org.jetbrains.compose.runtime:runtime-saveable", version.ref = "compose" }
 ksp = { group = "com.google.devtools.ksp", name = "symbol-processing-gradle-plugin", version.ref = "ksp" }
 dokka = { group = "org.jetbrains.dokka", name = "dokka-gradle-plugin", version = "2.1.0" }
-shadow-gradle = { module = "com.gradleup.shadow:shadow-gradle-plugin", version = "9.0.0-rc3" }
+shadow-gradle = { module = "com.gradleup.shadow:shadow-gradle-plugin", version = "9.7.0-SNAPSHOT" }
 
 # Language
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
