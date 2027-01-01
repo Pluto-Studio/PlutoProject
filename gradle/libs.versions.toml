@@ -20,7 +20,7 @@ junit = "5.11.4"
 testcontainers = "1.20.4"
 hash4j = "0.30.0"
 twelvemonkeys = "3.13.0"
-zstd-jni = "1.5.7-4"
+zstd-jni = "1.6.0-3"
 
 [plugins]
 shadow = { id = "com.gradleup.shadow", version = "9.0.0-rc3" }
